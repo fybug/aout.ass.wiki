@@ -1,3 +1,6 @@
+<p align="center">
+<img src="https://images.gitee.com/uploads/images/2020/1031/143233_9e8329ad_2071767.png" width="362" height="210" alt="Icon"/>
+
 这里可以让你快速开始框架的使用
 
 该框架使用 `globby` 自动扫描按指定格式存放的源代码文件。扫描后自动载入到 `Webpack` 的打包配置中
