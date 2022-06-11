@@ -11,6 +11,8 @@
 |加载模式|指定的字符串 ['sync','async','defer']，不可以是别的，也不能有空格|放在文件命名的后面，前面要加 `_` 做分割|控制模块的加载方式，分别为 同步加载，异步加载，延迟加载（body 加载完成后才运行）|sync|
 |模块后缀名|可在 `webpackRun/config/webpack/resolve.js` 中设定可解析的后缀名| | |`.js`，`.jsx`|
 
+> 加载模式 的变更使用 ScriptExtHtmlWebpackPlugin 进行，其文件名称是使用正则匹配，比如其中一个文件 a_async.js 可能会让 main_defer.js 变成 async 模式
+
 ### 注意
 
 不按照规范的拓展命名将会被视为文件名
